@@ -84,11 +84,7 @@ button.btn:hover {
       <input type="text" name="username" class="form-control input-sm" required>
     </div>
 
-    <div class="form-group">
-      <label class="control-label">Admin Password</label>
-      <input type="password" name="password" class="form-control input-sm" required>
-    </div>
-
+    
     <button name="submit" type="submit" class="btn btn-md">Log In</button>
   </form>
 
