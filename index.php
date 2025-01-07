@@ -126,3 +126,4 @@ button.btn:hover {
   <?php } ?>
 </div>
 
+<?php include 'theme/foot.php'; ?>
