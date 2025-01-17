@@ -11,29 +11,7 @@
     <h4><b> My Dashboard</b></h4>
   </header>
  
- <?php include 'inc/data.php'; ?>
- <div class="w3-container" style="padding-top:22px">
- <div class="w3-row">
- 	<h2>Recent Data</h2>
- <div class="table-responsive">
- 	<table class="table table-hover" id="table">
- 		<thead>
- 			<tr>
- 				<th>S/N</th>
- 				<th>Livestock No.</th>
- 				<th>Breed</th>
- 				<th>Weight</th>
- 				<th>Gender</th>
- 				<th>Symptoms</th>
- 				<th>description</th>
- 			</tr>
- 		</thead>
- 		<tbody>
- 			<?php
-               $qpi = $db->query("SELECT * FROM pigs ORDER BY id");
-               $result = $qpi->fetchAll(PDO::FETCH_OBJ);
-               $c = $qpi->rowCount();
-
+ 
                foreach ($result as $j) {
                	 $pigname = $j->pigno;
                	 $b_id = $j->breed_id;
