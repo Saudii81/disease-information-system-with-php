@@ -1,6 +1,19 @@
 <?php include 'setting/system.php'; ?>
 <?php include 'theme/head.php'; ?>
 
+<!-- Import Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+}
 
 .container {
   width: 100%;
