@@ -1,18 +1,4 @@
 
-<!DOCTYPE html>
-<html>
-<head>
-	<title><?php echo NAME_; ?></title>
-	
-<meta name="viewport" content="width=device-width, initial-scale=1">
-
-<meta charset="UTF-8">
-<!-- FILE BASED -->
-<link rel="stylesheet" href="./plugin/w3.css">
-<link rel="stylesheet" href="./plugin/bootstrap.min.css">
-<script src="./plugin/jquery-2.2.4.min.js"></script>
-<script src="./plugin/bootstrap.min.js"></script>
-<link rel="stylesheet" href="./plugin/font-awesome.min.css">
 
 <!-- CDN BASED  -->
 <script src="https://cdn.datatables.net/1.10.16/js/jquery.dataTables.min.js"></script>
