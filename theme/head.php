@@ -38,9 +38,12 @@ body {
  	 $('#table_pig').DataTable();
     
  })
-</script> 
+</script>
 
-
+<script>
+	$.fn.datepicker.defaults.format = "yyyy-mm-dd";
+	$('.datepicker').datepicker();
+</script>
 </head>
 <body>
 
