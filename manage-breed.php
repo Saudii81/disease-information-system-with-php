@@ -84,8 +84,3 @@
 	 		</div>
 	 	</div>
 	 	 </div>
-</div>
-
-</div>
-
-<?php include 'theme/foot.php'; ?>
