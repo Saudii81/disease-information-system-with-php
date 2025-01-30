@@ -1,5 +1,3 @@
-<?php 
-include 'setting/system.php';
 
 if(isset($_POST['removed'])){
 	$id=$_POST['selector'];
