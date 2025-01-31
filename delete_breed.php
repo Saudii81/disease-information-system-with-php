@@ -8,6 +8,5 @@ if(isset($_POST['removed'])){
 	{
 		 $query = $db->query("DELETE FROM breed where id ='$id[$i]'");
 	}
-    header("location: manage-breed.php");
-}
+   
 ?>
