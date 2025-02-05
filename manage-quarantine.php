@@ -1,5 +1,7 @@
 <?php include 'setting/system.php'; ?>
-
+<?php include 'theme/head.php'; ?>
+<?php include 'theme/sidebar.php'; ?>
+<?php include 'session.php'; ?>
 
 
 
