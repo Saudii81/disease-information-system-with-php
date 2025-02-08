@@ -32,7 +32,8 @@
 	 					<th>Breed</th>
 	 					<th>Disease</th>
 	 				</tr>
-	 			
+	 			</thead>
+	 			<tbody>
 	 				<?php
 
 	 				$get = $db->query("SELECT * FROM quarantine");
