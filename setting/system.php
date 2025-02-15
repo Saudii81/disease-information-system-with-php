@@ -7,5 +7,5 @@ define('NAME_', 'Livestock FARM');
 define('NAME_X', 'Feed Forward Disease Information System');
 
 
-ob_start();
+ob_start(); 
 session_start();
