@@ -2,7 +2,7 @@
  $pCount = $uCount = $bCount = $qCount = '';
 
  $query = $db->query("SELECT * FROM pigs");
- $pCount = $query->rowCount(); 
+ $pCount = $query->rowCount();
 
  $quer = $db->query("SELECT * FROM breed");
  $bCount = $quer->rowCount();
