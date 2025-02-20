@@ -10,7 +10,7 @@
  $que = $db->query("SELECT * FROM quarantine");
  $qCount = $que->rowCount();
 
- $qu = $db->query("SELECT * FROM admin");
+ $qu = $db->query("SELECT * FROM admin"); 
  $uCount = $qu->rowCount();
 
 ?>
