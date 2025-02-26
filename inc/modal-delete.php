@@ -10,7 +10,7 @@
 	   <div class="modal-body">
 		  <div class="alert alert-danger">
 		     <p>Are you sure you want to remove livestock from quarantine list?.</p>
-		  </div>
+		  </div> 
        </div>
 	   <div class="modal-footer">
 		  <button class="btn" data-dismiss="modal" aria-hidden="true"><i class="fa fa-times"></i> Close</button>
