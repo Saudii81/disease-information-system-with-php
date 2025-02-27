@@ -29,7 +29,7 @@
 		   <h3 class="modal-title">Delete breed?</h3>
 	    </div>
 
-	   <div class="modal-body">
+	   <div class="modal-body"> 
 		  <div class="alert alert-danger">
 		     <p>Are you sure you want to remove breed from list?.</p>
 		  </div>
