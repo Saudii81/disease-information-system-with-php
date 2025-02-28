@@ -30,7 +30,7 @@
 	      	$n_arrived = $_POST['arrived'];
 	      	$n_breed = $_POST['breed'];
 	      	$n_remark = $_POST['remark'];
-	      	$n_status = $_POST['status'];
+	      	$n_status = $_POST['status']; 
 	      	$n_gender = $_POST['gender'];
 
       	
