@@ -21,7 +21,7 @@ body, html {
 .sidebar-green a {
   color: white !important;
   font-weight: 500;
-} 
+}
 
 .sidebar-green a:hover {
   background-color: #1b5e20 !important; /* darker hover effect */
