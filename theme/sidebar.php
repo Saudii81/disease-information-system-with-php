@@ -8,7 +8,7 @@ body, html {
 }
 
 /* Custom green shades for better visual contrast */
-.topbar-green {
+.topbar-green { 
   background-color: #1b5e20 !important; /* deep green */
   color: white !important;
 }
