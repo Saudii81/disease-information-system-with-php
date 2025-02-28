@@ -5,7 +5,7 @@
 /* Apply Montserrat globally */
 body, html {
   font-family: 'Montserrat', sans-serif !important;
-}
+} 
 
 /* Custom green shades for better visual contrast */
 .topbar-green {
