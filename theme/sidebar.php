@@ -82,5 +82,5 @@ h5, span, a, button {
      onclick="w3_close()" 
      style="cursor:pointer" 
      title="close side menu" 
-     id="myOverlay">
+     id="myOverlay"> 
 </div>
