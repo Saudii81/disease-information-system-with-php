@@ -72,7 +72,7 @@ h5, span, a, button {
       <i class="fa fa-diamond fa-fw"></i> Reports
     </a>
     <a href="logout.php" class="w3-bar-item w3-button w3-padding">
-      <i class="fa fa-power-off fa-fw"></i> Log out 
+      <i class="fa fa-power-off fa-fw"></i> Log out
     </a><br><br>
   </div>
 </nav>
