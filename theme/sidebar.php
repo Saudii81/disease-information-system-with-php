@@ -60,7 +60,7 @@ h5, span, a, button {
        <i class="fa fa-remove fa-fw"></i> Close Menu
     </a>
     <a href="dashboard.php" class="w3-bar-item w3-button w3-padding" style="background-color:#1b5e20;">
-      <i class="fa fa-users fa-fw"></i> Dashboard 
+      <i class="fa fa-users fa-fw"></i> Dashboard
     </a>
     <a href="manage-pig.php" class="w3-bar-item w3-button w3-padding">
       <i class="fa fa-eye fa-fw"></i> Manage Livestock
