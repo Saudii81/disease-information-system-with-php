@@ -15,7 +15,7 @@ body, html {
 
 .sidebar-green {
   background-color: #2e7d32 !important; /* lighter green */
-  color: white !important; 
+  color: white !important;
 }
 
 .sidebar-green a {
