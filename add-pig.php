@@ -11,7 +11,7 @@
     <h5><b><i class="fa fa-dashboard"></i> Livestock Management > Add</b></h5>
   </header>
  
- <?php include 'inc/data.php'; ?> 
+ <?php include 'inc/data.php'; ?>
 
  
  <div class="w3-container" style="padding-top:22px">
