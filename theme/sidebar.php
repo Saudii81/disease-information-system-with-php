@@ -52,7 +52,7 @@ h5, span, a, button {
   </div>
   <hr>
   <div class="w3-container">
-    <h5>Menu</h5>
+    <h5>Menu</h5> 
   </div>
   <div class="w3-bar-block">
     <a href="#" class="w3-bar-item w3-button w3-padding-16 w3-hide-large w3-dark-grey w3-hover-black" 
